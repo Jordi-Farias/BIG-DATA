@@ -1,0 +1,1 @@
+Este proyecto durante el curso de BIG DATA y se realizo para poder entender y comprender el funcionamiento de el metodo de recuperacionde informacion de LSI (Latent Semantic Indexing).
